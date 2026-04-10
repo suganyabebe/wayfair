@@ -1,4 +1,9 @@
 happy happy gggg
 place an order for a desktop having in min price added
+<<<<<<< HEAD
 aaaaaa ssss yyyy eeee
 rest tfhb
+=======
+aaaaaa ssss yyyy rest
+fyet
+>>>>>>> lingesh
