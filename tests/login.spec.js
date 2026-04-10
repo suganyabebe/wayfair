@@ -18,8 +18,10 @@ test('lanch url',async ({page}) => { //async ->to handle asychonoisation. codes 
         await page.goBack("https://www.bing.com/");
                         await page.waitForTimeout(3000);
 
-                        await page.reload("https://www.bing.com/");
-                                                await page.waitForTimeout(3000);
+                        
+                        
+await page.reload("https://www.bing.com/");
+await page.waitForTimeout(3000);
 
                        
 
