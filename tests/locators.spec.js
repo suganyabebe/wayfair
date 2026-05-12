@@ -8,7 +8,7 @@ test('launch url' ,async({page}) => {
     const searchbar = await page.locator('textarea.gLFyf'); // ---> locator kulla id name enter pannirkan
    await searchbar.fill("computer");
    await page.waitForTimeout(3000);
-   await searchbar.click("enter");
+   await searchbar.click("textarea.gLFyf");
    await page.waitForTimeout(3000);
 
 
